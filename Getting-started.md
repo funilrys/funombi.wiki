@@ -6,7 +6,7 @@ I recommend you to clone the repository with
 git clone https://github.com/funilrys/acadir.git
 ```
 ## Install Dependencies
-Go under the cloned folden the run:
+Go under the cloned folder, then run:
 ```
 composer update
 ```
