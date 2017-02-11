@@ -1,5 +1,11 @@
-* Database
-* Debugger
+# Overview
+* [Database](https://github.com/funilrys/acadir/wiki/Configuration#database)
+  * [File Location](https://github.com/funilrys/acadir/wiki/Configuration#file-location)
+  * [Namespace](https://github.com/funilrys/acadir/wiki/Configuration#namespace)
+  * [Constants](https://github.com/funilrys/acadir/wiki/Configuration#constants)
+* [Debugger](https://github.com/funilrys/acadir/wiki/Configuration#debugger)
+
+***
 
 # Database
 
@@ -18,11 +24,36 @@ namespace App\Config
 ## Constants
 
 ```php
-DB_HOST // Used to get the host to connect with
-DB_NAME // Name of the database to connect to
-DB_USER // Username for database access
+/**
+* Host of the database
+*
+* @var string
+*/
+DB_HOST
+
+/**
+* Name of the database
+*
+* @var string
+*/
+DB_NAME
+
+/**
+* Username to initiate the database connection
+*
+* @var string
+*/
+DB_USER
+
+/**
+* Password according to DB_USER
+*
+* @var string
+*/
 DB_PASSWORD // Password according to username
 ```
+
+***
 
 # Debugger
 For the debugger we use [Kint](https://github.com/raveren/kint) debugger tool. 
