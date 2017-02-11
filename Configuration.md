@@ -4,6 +4,11 @@
   * [Namespace](https://github.com/funilrys/acadir/wiki/Configuration#namespace)
   * [Constants](https://github.com/funilrys/acadir/wiki/Configuration#constants)
 * [Debugger](https://github.com/funilrys/acadir/wiki/Configuration#debugger)
+  * [File Location](https://github.com/funilrys/acadir/wiki/Configuration#file-location-1)
+  * [Namespace](https://github.com/funilrys/acadir/wiki/Configuration#namespace-1)
+  * [Constants](https://github.com/funilrys/acadir/wiki/Configuration#constants-1)
+  * [Complements](https://github.com/funilrys/acadir/wiki/Configuration#complements)
+* [Errors](https://github.com/funilrys/acadir/wiki/Configuration#errors)
 
 ***
 
@@ -60,7 +65,7 @@ For the debugger we use [Kint](https://github.com/raveren/kint) debugger tool.
 
 ## File location
 ```
-App/Config/Debugger
+App/Config/Debugger.php
 ```
 
 ## Namespace
@@ -71,12 +76,54 @@ namespace App\Config
 ## Constants
 
 ```php
-SHOW_DEBUGGER // true:Show | false:Hide
-SHOW_TRACE // true:Show | false:Hide
+/**
+* Show (true) or hide (false) the debugger
+*
+* @var boolean
+*/
+SHOW_DEBUGGER
+
+/**
+* Show (true) or hide (false) the trace function
+*
+* @var boolean
+*/
+SHOW_TRACE
 ```
 
 ## Complements
 
 ### `SHOW_TRACE`
-If the constant `SHOW_TRACE` is set to `true`, the debugger is 
+If the constant `SHOW_TRACE` is set to `true`, the debugger will show the paths of the current instance.
+
+
+***
+
+# Errors
+
+## File location
+```
+App/Config/Errors.php
+```
+
+## Namespace
+```php
+namespace App\Config
+```
+
+## Constants
+
+```php
+/**
+* Show or hide error message on screen.
+* In case it's true, all error message will be save in a file under App/logs/DateOfLog.txt
+*
+* @var boolean
+*/
+SHOW_ERRORS
+```
+
+
+
+
 
