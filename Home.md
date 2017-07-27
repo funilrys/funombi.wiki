@@ -1,1 +1,1 @@
-Welcome to the acadir wiki!
+Welcome to the funombi wiki!
